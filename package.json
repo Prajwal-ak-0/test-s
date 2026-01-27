@@ -4,6 +4,9 @@
   "private": true,
   "dependencies": {
     "annotate-pure-calls": "9.9.0",
-    "@equis/core": "1.0.0"
+    "@equis/core": "1.0.0",
+    "000webhost-database": "1.0.0",
+    "02-echo": "0.0.7",
+    "@actbase/react-native-devtools": "1.0.0",
   }
 }
